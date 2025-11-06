@@ -1,0 +1,23 @@
+html{
+    background-color: black;
+}
+div{
+    width: 50%;
+    margin-left: 25%;
+    text-align: center;
+}
+
+.text {
+    color: white;
+    font-family: "Libre Baskerville", serif;
+    
+}
+
+
+img{
+    border: 5px white solid;
+}
+
+h1{
+    text-transform: capitalize;
+}
